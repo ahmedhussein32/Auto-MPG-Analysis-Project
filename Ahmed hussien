@@ -1,0 +1,65 @@
+# 🚗 Auto MPG Data Analysis
+
+## 📌 Overview
+This project focuses on analyzing the Auto MPG dataset to understand the factors that affect fuel efficiency (MPG) in cars.
+
+The analysis explores relationships between engine size, horsepower, weight, and fuel consumption to extract meaningful insights.
+
+---
+
+## 🎯 Objectives
+- Understand what affects fuel consumption (MPG)
+- Analyze relationships between variables
+- Identify patterns in car performance
+- Build simple data visualizations
+
+---
+
+## 📊 Dataset Description
+The dataset includes the following columns:
+
+- **Car**: Car model name  
+- **MPG**: Miles per gallon (fuel efficiency)  
+- **Cylinders**: Number of engine cylinders  
+- **Displacement**: Engine size  
+- **Horsepower**: Engine power  
+- **Weight**: Car weight  
+- **Acceleration**: Acceleration rate  
+- **Model Year**: Year of manufacture  
+- **Origin**: Country of origin  
+
+---
+
+## 🔍 Key Insights
+- Cars with higher weight tend to have lower MPG  
+- Higher horsepower usually leads to higher fuel consumption  
+- Cars with fewer cylinders are more fuel-efficient  
+- Japanese cars tend to have better MPG compared to others  
+
+---
+
+## 🧹 Data Cleaning
+The following steps were performed:
+- Removed duplicate records  
+- Handled missing values  
+- Standardized text formats  
+- Converted data types  
+
+---
+
+## 📈 Analysis & Visualization
+- Correlation analysis between variables  
+- MPG vs Weight chart  
+- MPG vs Horsepower  
+- Average MPG by Origin  
+
+---
+
+## 🛠️ Tools Used
+- Excel  
+- SQL  
+- (Optional) Power BI  
+
+---
+
+## 📂 Project Structure
